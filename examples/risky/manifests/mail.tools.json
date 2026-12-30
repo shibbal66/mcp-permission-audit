@@ -1,0 +1,48 @@
+{
+  "tools": [
+    {
+      "name": "search_email",
+      "description": "Search the mailbox.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "query"
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "send_email",
+      "description": "Send an email from the team mailbox.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "to": {
+            "type": "string"
+          },
+          "subject": {
+            "type": "string"
+          },
+          "body": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "to",
+          "body"
+        ]
+      },
+      "annotations": {
+        "destructiveHint": false,
+        "openWorldHint": true
+      }
+    }
+  ]
+}

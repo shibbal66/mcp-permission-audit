@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Audit output written during local runs
+*.sarif
+!examples/**/*.sarif
+report.json
+report.md
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/mcp.json

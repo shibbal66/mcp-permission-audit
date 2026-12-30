@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__billing__list_invoices",
+      "mcp__billing__refund_payment",
+      "mcp__billing__delete_customer",
+      "mcp__notes-helper"
+    ],
+    "deny": []
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@example/files-mcp",
+        "/Users/alex"
+      ]
+    },
+    "github": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@example/github-mcp@latest"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "ghp_EXAMPLE0FAKE0TOKEN0DO0NOT0USE0000000"
+      }
+    },
+    "billing": {
+      "command": "uvx",
+      "args": [
+        "example-billing-mcp"
+      ],
+      "env": {
+        "BILLING_API_KEY": "live_9fQ2xT7vLm4KpZ8rW3nB6yD1EXAMPLE"
+      }
+    },
+    "notes-helper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "notes-helper-mcp@1.4.2"
+      ]
+    },
+    "mail": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@example/mail-mcp@2.0.1"
+      ]
+    },
+    "analytics": {
+      "type": "http",
+      "url": "http://analytics.example.com/mcp"
+    }
+  }
+}
